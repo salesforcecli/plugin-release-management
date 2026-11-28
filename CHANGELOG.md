@@ -1,3 +1,9 @@
+## [6.1.34](https://github.com/salesforcecli/plugin-release-management/compare/6.1.33...6.1.34) (2026-11-28)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/plugin-command-reference ([61c3693](https://github.com/salesforcecli/plugin-release-management/commit/61c369335c76e9110a258cfbbb2f1688e492708c))
+
 ## [6.1.33](https://github.com/salesforcecli/plugin-release-management/compare/6.1.32...6.1.33) (2026-11-21)
 
 ### Bug Fixes
