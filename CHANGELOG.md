@@ -1,3 +1,9 @@
+## [6.1.35](https://github.com/salesforcecli/plugin-release-management/compare/6.1.34...6.1.35) (2026-11-28)
+
+### Bug Fixes
+
+- **deps:** bump @aws-sdk/client-s3 from 3.1166.0 to 3.1177.0 ([c72864d](https://github.com/salesforcecli/plugin-release-management/commit/c72864dcb5e2984dbf20edc92c2e6073aae99fa8))
+
 ## [6.1.34](https://github.com/salesforcecli/plugin-release-management/compare/6.1.33...6.1.34) (2026-11-28)
 
 ### Bug Fixes
