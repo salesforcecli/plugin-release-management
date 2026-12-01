@@ -1,3 +1,9 @@
+## [6.1.36](https://github.com/salesforcecli/plugin-release-management/compare/6.1.35...6.1.36) (2026-12-01)
+
+### Bug Fixes
+
+- bump roxy-agent to v8 ([b36040d](https://github.com/salesforcecli/plugin-release-management/commit/b36040dd5a414d2a4bea80ad1ebcca4dc990168a))
+
 ## [6.1.35](https://github.com/salesforcecli/plugin-release-management/compare/6.1.34...6.1.35) (2026-11-28)
 
 ### Bug Fixes
