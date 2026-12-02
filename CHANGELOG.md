@@ -1,3 +1,9 @@
+## [6.1.39](https://github.com/salesforcecli/plugin-release-management/compare/6.1.38...6.1.39) (2026-12-02)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([65d80ee](https://github.com/salesforcecli/plugin-release-management/commit/65d80ee2a3f7a889838da2fcee8f47557a4596b3))
+
 ## [6.1.38](https://github.com/salesforcecli/plugin-release-management/compare/6.1.37...6.1.38) (2026-12-02)
 
 ### Bug Fixes
