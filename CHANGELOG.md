@@ -1,3 +1,9 @@
+## [6.1.38](https://github.com/salesforcecli/plugin-release-management/compare/6.1.37...6.1.38) (2026-12-02)
+
+### Bug Fixes
+
+- **deps:** bump fast-xml-parser from 5.12.0 to 5.12.1 ([f42cccb](https://github.com/salesforcecli/plugin-release-management/commit/f42cccb6237bb2aa748351e4982be6518c36ea5d))
+
 ## [6.1.37](https://github.com/salesforcecli/plugin-release-management/compare/6.1.36...6.1.37) (2026-12-02)
 
 ### Bug Fixes
