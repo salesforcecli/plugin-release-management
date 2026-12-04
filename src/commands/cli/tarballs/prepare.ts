@@ -127,6 +127,12 @@ export default class Prepare extends SfCommand<void> {
     this.remove(jsforceESMBrowserBuild, 'jsforce/browser directory');
     // END
 
+    // Native prebuilds for the Bare JavaScript runtime (bare-fs, bare-path, bare-url, bare-buffer, ...), pulled in by
+    // tar-stream@3. Node never loads them: tar-stream only selects bare-fs under the `bare` import condition. They are
+    // unsigned Mach-O binaries, so Apple notarization rejects the macOS pkg with them inside. See W-25145475.
+    const barePrebuilds = await find(`${baseDirGlob}/**/bare-*/prebuilds`, { onlyDirectories: true });
+    this.remove(barePrebuilds, 'bare-* prebuilds directories');
+
     // This breaks compilation. We need to probably do this right before the pack, but then this will
     // break compilation the next time compile is ran without doing a yarn install --force
     // Strip .d.ts under all of node_modules. Keep only generator template sources shipped under
