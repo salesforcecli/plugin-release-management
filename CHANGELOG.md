@@ -1,3 +1,9 @@
+## [6.1.41](https://github.com/salesforcecli/plugin-release-management/compare/6.1.40...6.1.41) (2026-12-04)
+
+### Bug Fixes
+
+- remove bare-\* native prebuilds before packing tarballs @W-25145475@ ([675c3f3](https://github.com/salesforcecli/plugin-release-management/commit/675c3f3dbe195992c842fb83ccb5613d21d5cc4e))
+
 ## [6.1.40](https://github.com/salesforcecli/plugin-release-management/compare/6.1.39...6.1.40) (2026-12-02)
 
 ### Bug Fixes
