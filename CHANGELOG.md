@@ -1,3 +1,9 @@
+## [6.1.43](https://github.com/salesforcecli/plugin-release-management/compare/6.1.42...6.1.43) (2026-12-05)
+
+### Bug Fixes
+
+- **deps:** bump websocket-driver from 0.8.2 to 0.8.3 ([35b0a43](https://github.com/salesforcecli/plugin-release-management/commit/35b0a43e6d654cc09b2d7bf44ee20cf03bd0f102))
+
 ## [6.1.42](https://github.com/salesforcecli/plugin-release-management/compare/6.1.41...6.1.42) (2026-12-05)
 
 ### Bug Fixes
