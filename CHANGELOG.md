@@ -1,3 +1,9 @@
+## [6.1.45](https://github.com/salesforcecli/plugin-release-management/compare/6.1.44...6.1.45) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/plugin-trust from 4.1.6 to 4.1.11 ([a8d29bb](https://github.com/salesforcecli/plugin-release-management/commit/a8d29bbde556cd574795a51fe5abdfc0d5e80989))
+
 ## [6.1.44](https://github.com/salesforcecli/plugin-release-management/compare/6.1.43...6.1.44) (2026-12-06)
 
 ### Bug Fixes
