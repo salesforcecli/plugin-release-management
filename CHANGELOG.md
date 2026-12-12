@@ -1,3 +1,9 @@
+## [6.1.46](https://github.com/salesforcecli/plugin-release-management/compare/6.1.45...6.1.46) (2026-12-12)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/core from 9.6.0 to 9.6.6 ([11772da](https://github.com/salesforcecli/plugin-release-management/commit/11772daba6ef0cbe16e40ed47f595e53077b0a50))
+
 ## [6.1.45](https://github.com/salesforcecli/plugin-release-management/compare/6.1.44...6.1.45) (2026-12-06)
 
 ### Bug Fixes
