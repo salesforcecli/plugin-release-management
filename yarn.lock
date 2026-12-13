@@ -1060,10 +1060,26 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@jsforce/jsforce-node@^3.10.17", "@jsforce/jsforce-node@^3.12.0", "@jsforce/jsforce-node@^3.13.1":
+"@jsforce/jsforce-node@^3.10.17", "@jsforce/jsforce-node@^3.12.0":
   version "3.13.3"
   resolved "https://registry.yarnpkg.com/@jsforce/jsforce-node/-/jsforce-node-3.13.3.tgz#16942d26ff6dd380b21ba7f003261e67d27db62a"
   integrity sha512-agRQQDaUiptVn8bdx0AhOkS/oX0HDVldwQivs/rMNnc7RoZHwNumiKXhGGtBrIyb8+mpsaqrVHpTE7n+NYePiw==
+  dependencies:
+    "@sindresorhus/is" "^4"
+    base64url "^3.0.1"
+    cross-spawn "^7.0.6"
+    csv-parse "^7.0.2"
+    csv-stringify "^6.8.3"
+    faye "^1.4.2"
+    form-data "^4.0.6"
+    multistream "^3.1.0"
+    undici "^8.11.0"
+    xml2js "^0.6.2"
+
+"@jsforce/jsforce-node@^3.13.4":
+  version "3.13.4"
+  resolved "https://registry.yarnpkg.com/@jsforce/jsforce-node/-/jsforce-node-3.13.4.tgz#4cf089352dae4a2173fd6324d2b60f6391f38f1f"
+  integrity sha512-qAaK03OwByrCfSNj4Rz/1kLOZtHFaLujqvlEMCG+I+8ypT3FcBKX/1xNnYCp399ThrmSIyKk+LRwwpCJSXNe1Q==
   dependencies:
     "@sindresorhus/is" "^4"
     base64url "^3.0.1"
@@ -1800,13 +1816,13 @@
     debug "^4.4.3"
     handlebars "^4.7.10"
 
-"@salesforce/plugin-info@^4.0.27":
-  version "4.0.31"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-info/-/plugin-info-4.0.31.tgz#8a1fd92c95ab0d6cb105717a9463f55d7241e9ab"
-  integrity sha512-nVw4GLUmhwbhDKYvoRQ7jl5D0pn/TV9oQPx1qpxVGKinrujzyxQrQRLajpGxP4W+zaxKj97UEjJ64CfwjXxq0A==
+"@salesforce/plugin-info@^4.0.31":
+  version "4.0.33"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-info/-/plugin-info-4.0.33.tgz#7fdcd81eab0f1b2b30d6b1f028450d57995799b0"
+  integrity sha512-PyipKKG2nRgXO0RXAYCKvxvovt1oMg16PyorPg9bNRiB4GN4qfT8Tt1biHLw2+fe8WbQ80c9R6NXHVRuO7V9LQ==
   dependencies:
     "@inquirer/prompts" "^7.10.1"
-    "@jsforce/jsforce-node" "^3.13.1"
+    "@jsforce/jsforce-node" "^3.13.4"
     "@oclif/core" "^5.1.11"
     "@salesforce/core" "^9.1.11"
     "@salesforce/kit" "^4.0.8"
@@ -1819,17 +1835,17 @@
     semver "^7.8.1"
     which "^4"
 
-"@salesforce/plugin-trust@^4.1.11":
-  version "4.1.11"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-trust/-/plugin-trust-4.1.11.tgz#ff0fadca087b55c89ef239ab1edb3a58294425ab"
-  integrity sha512-MS3P2Ptr+XNOkJWlhxJKXH1ga2ngfV1A8gSDjiD7490YC3F1bAiLrAg3/0EiJKM1iyrOLNvRRdyzZd2rNKekvw==
+"@salesforce/plugin-trust@^4.1.14":
+  version "4.1.14"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-trust/-/plugin-trust-4.1.14.tgz#c2eb756ee829f35b906dbabdce6d0c054a6b839b"
+  integrity sha512-rmU55g4dy5bRMEEa5zk4u50IxUnXdMOra2WDqK5pSdGFO+yggn/QJUizu+l/5ibeQGEr7YDyOlbpSrtpjGfF5g==
   dependencies:
     "@oclif/core" "^5.1.11"
     "@salesforce/core" "^9.4.4"
     "@salesforce/kit" "^4.0.1"
-    "@salesforce/plugin-info" "^4.0.27"
+    "@salesforce/plugin-info" "^4.0.31"
     "@salesforce/sf-plugins-core" "^13.0.4"
-    cross-spawn "^7.0.6"
+    cross-spawn "^7.1.2"
     got "^13.0.0"
     npm "^11.21.3"
     npm-run-path "^4.0.1"
@@ -3596,7 +3612,7 @@ create-require@^1.1.0:
   resolved "https://registry.yarnpkg.com/create-require/-/create-require-1.1.1.tgz#c1d7e8f1e5f6cfc9ff65f9cd352d37348756c333"
   integrity sha512-dcKFX3jn0MpIaXjisoRvexIJVEKzaq7z2rZKxf+MSr9TkdmHmsU4m2lcLojrj/FHl8mk5VxMmYA+ftRkP/3oKQ==
 
-cross-spawn@^7.0.0, cross-spawn@^7.0.3, cross-spawn@^7.0.6:
+cross-spawn@^7.0.0, cross-spawn@^7.0.3, cross-spawn@^7.0.6, cross-spawn@^7.1.2:
   version "7.1.2"
   resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-7.1.2.tgz#3e2739b30512a074fd9d40681f087ec1dc961f43"
   integrity sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==
