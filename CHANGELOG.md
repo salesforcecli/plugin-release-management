@@ -1,3 +1,9 @@
+## [6.1.51](https://github.com/salesforcecli/plugin-release-management/compare/6.1.50...6.1.51) (2026-12-16)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([f939212](https://github.com/salesforcecli/plugin-release-management/commit/f9392129782c44771110e12eb92997731446c94d))
+
 ## [6.1.50](https://github.com/salesforcecli/plugin-release-management/compare/6.1.49...6.1.50) (2026-12-13)
 
 ### Bug Fixes
