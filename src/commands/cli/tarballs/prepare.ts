@@ -133,6 +133,21 @@ export default class Prepare extends SfCommand<void> {
     const barePrebuilds = await find(`${baseDirGlob}/**/bare-*/prebuilds`, { onlyDirectories: true });
     this.remove(barePrebuilds, 'bare-* prebuilds directories');
 
+    // Standalone tarballs only need runtime code, not Effect sources or browser bundles.
+    const unusedStandaloneFiles = [
+      'effect/{src,ai-docs}',
+      '@effect/*/{src,ai-docs}',
+      'xml2js/lib/xml2js.bc.js',
+      'csv-parse/dist/{umd,iife}',
+      'csv-stringify/dist/{umd,iife}',
+      'isomorphic-git/index.umd.min.js',
+    ];
+    const unusedStandalonePaths = await fg(
+      unusedStandaloneFiles.flatMap((path) => [`${baseDirGlob}/${path}`, `${baseDirGlob}/**/node_modules/${path}`]),
+      { onlyFiles: false, followSymbolicLinks: false }
+    );
+    this.remove(unusedStandalonePaths, 'Effect source and AI docs and browser bundles');
+
     // This breaks compilation. We need to probably do this right before the pack, but then this will
     // break compilation the next time compile is ran without doing a yarn install --force
     // Strip .d.ts under all of node_modules. Keep only generator template sources shipped under
