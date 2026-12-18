@@ -1,3 +1,9 @@
+## [6.1.52](https://github.com/salesforcecli/plugin-release-management/compare/6.1.51...6.1.52) (2026-12-18)
+
+### Performance Improvements
+
+- prune unused standalone tarball files ([#1835](https://github.com/salesforcecli/plugin-release-management/issues/1835)) ([4fb5b0b](https://github.com/salesforcecli/plugin-release-management/commit/4fb5b0bbea6e998a0c4d30321694da68543385b2))
+
 ## [6.1.51](https://github.com/salesforcecli/plugin-release-management/compare/6.1.50...6.1.51) (2026-12-16)
 
 ### Bug Fixes
