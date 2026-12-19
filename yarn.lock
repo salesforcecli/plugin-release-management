@@ -1682,13 +1682,13 @@
     "@pnpm/network.ca-file" "^1.0.1"
     config-chain "^1.1.11"
 
-"@salesforce/cli-plugins-testkit@^5.3.98":
-  version "5.3.98"
-  resolved "https://registry.yarnpkg.com/@salesforce/cli-plugins-testkit/-/cli-plugins-testkit-5.3.98.tgz#338604babc89287ecf04d76d5baaf6c23747aeda"
-  integrity sha512-qriN1gD2SLugQTx6vK7uco2uF/iBUuRgktbb7+usZg/3gu2Le+uXPvxooBVfwUUR87DGjdwY5tcfo4bXKQI+wg==
+"@salesforce/cli-plugins-testkit@^5.3.101":
+  version "5.3.101"
+  resolved "https://registry.yarnpkg.com/@salesforce/cli-plugins-testkit/-/cli-plugins-testkit-5.3.101.tgz#300d82fb8550506d4b539da8085d2ebd6b3ad3ae"
+  integrity sha512-xn5o+2GpfffcyTVf3peFI6g1LybjD9yUcf6SeTfPz1ntSLSXNENdHHcR1oRC42kkRYmpoE2CGDlXVJsv80XIqQ==
   dependencies:
-    "@salesforce/core" "^9.6.0"
-    "@salesforce/kit" "^4.0.10"
+    "@salesforce/core" "^9.6.6"
+    "@salesforce/kit" "^4.0.12"
     "@salesforce/ts-types" "^3.2.4"
     "@types/shelljs" "^0.10.0"
     debug "^4.4.3"
@@ -1796,10 +1796,10 @@
   dependencies:
     "@salesforce/ts-types" "^2.0.12"
 
-"@salesforce/kit@^4.0.0", "@salesforce/kit@^4.0.1", "@salesforce/kit@^4.0.10", "@salesforce/kit@^4.0.8":
-  version "4.0.10"
-  resolved "https://registry.yarnpkg.com/@salesforce/kit/-/kit-4.0.10.tgz#1d85a4d6733f1e2edc0b7aa158117716dab92a5f"
-  integrity sha512-LXCswafab7AYmpaEvjHmpI3Ueg4dk9c/vFfHSEenVyx/dF1ABlxmf8kpVyox6iRBBh3RvM5/LkQMtXUv7iSd7w==
+"@salesforce/kit@^4.0.0", "@salesforce/kit@^4.0.1", "@salesforce/kit@^4.0.10", "@salesforce/kit@^4.0.12", "@salesforce/kit@^4.0.8":
+  version "4.0.12"
+  resolved "https://registry.yarnpkg.com/@salesforce/kit/-/kit-4.0.12.tgz#76504929b3d92e7c583990a0e8d597155c833160"
+  integrity sha512-ffGwY7wznLNh0L6y4e4OE1ed2n2sA9lRKqGsdUlY6fo05XIMlXXl0IT6XH5fwP9SIRhV3j9zTF4mdyABZ/Pv9A==
   dependencies:
     "@salesforce/ts-types" "^3.2.4"
 
