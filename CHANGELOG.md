@@ -1,3 +1,9 @@
+## [6.1.54](https://github.com/salesforcecli/plugin-release-management/compare/6.1.53...6.1.54) (2026-12-19)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/cli-plugins-testkit from 5.3.98 to 5.3.101 ([bbe0090](https://github.com/salesforcecli/plugin-release-management/commit/bbe00909e112121d7bdb474d29313d8b9a78edee))
+
 ## [6.1.53](https://github.com/salesforcecli/plugin-release-management/compare/6.1.52...6.1.53) (2026-12-19)
 
 ### Bug Fixes
