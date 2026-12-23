@@ -1,3 +1,9 @@
+## [6.1.55](https://github.com/salesforcecli/plugin-release-management/compare/6.1.54...6.1.55) (2026-12-23)
+
+### Bug Fixes
+
+- **deps:** bump postcss-selector-parser from 7.1.6 to 7.2.1 ([1c66526](https://github.com/salesforcecli/plugin-release-management/commit/1c66526ddb5d5633aadc7765dc6a15edeeac69bf))
+
 ## [6.1.54](https://github.com/salesforcecli/plugin-release-management/compare/6.1.53...6.1.54) (2026-12-19)
 
 ### Bug Fixes
