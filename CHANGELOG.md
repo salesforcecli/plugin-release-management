@@ -1,3 +1,9 @@
+## [6.1.56](https://github.com/salesforcecli/plugin-release-management/compare/6.1.55...6.1.56) (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** bump http-cache-semantics from 4.2.0 to 4.3.0 ([4a4ca66](https://github.com/salesforcecli/plugin-release-management/commit/4a4ca66eaa2eb7d07afe5e25f888b99f22d3e92f))
+
 ## [6.1.55](https://github.com/salesforcecli/plugin-release-management/compare/6.1.54...6.1.55) (2026-12-23)
 
 ### Bug Fixes
