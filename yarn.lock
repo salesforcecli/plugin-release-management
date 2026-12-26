@@ -10,7 +10,7 @@
     ansi-styles "^6.2.1"
     is-fullwidth-code-point "^4.0.0"
 
-"@aws-sdk/checksums@^3.1002.10":
+"@aws-sdk/checksums@^3.1003.0":
   version "3.1003.0"
   resolved "https://registry.yarnpkg.com/@aws-sdk/checksums/-/checksums-3.1003.0.tgz#1bd2965e885656f1098ac9fc6f587ee34bfc0290"
   integrity sha512-W8qHobioYECJiH7Z6VvkFhkvpFKvN0Uup4MMYvSdWypZvHyd2bmeRwjpI/UWPHOUbYgU6RzoW39pr5YTkloj5Q==
@@ -35,24 +35,24 @@
     "@smithy/types" "^4.16.1"
     tslib "^2.6.2"
 
-"@aws-sdk/client-s3@^3.1079.0", "@aws-sdk/client-s3@^3.1191.0":
-  version "3.1191.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-s3/-/client-s3-3.1191.0.tgz#380faccd8f812bd4b0908646a2ec0c9bebfe0580"
-  integrity sha512-P8vbRsMynHwmgSWOb2KyeMafPQojhhmHoZw03LfOJCOT5yz/Zt2Zh3oei7aOsSAiS4mfoF2uP+2Uz1Y4oVYOLA==
+"@aws-sdk/client-s3@^3.1079.0", "@aws-sdk/client-s3@^3.1196.0":
+  version "3.1196.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-s3/-/client-s3-3.1196.0.tgz#b181f85680189fb029debd858b5c60833d4a0c5a"
+  integrity sha512-IeUUVp6eCWlPe14ZZlXlPYAvJC83VJxpFflzdJBqWHkQJ/p7WAfqpY31c8xA2onPlg//xNS/FnkvtEeAG/3rhA==
   dependencies:
-    "@aws-sdk/checksums" "^3.1002.10"
-    "@aws-sdk/core" "^3.982.0"
-    "@aws-sdk/credential-provider-node" "^3.973.0"
-    "@aws-sdk/middleware-sdk-s3" "^3.972.96"
+    "@aws-sdk/checksums" "^3.1003.0"
+    "@aws-sdk/core" "^3.982.2"
+    "@aws-sdk/credential-provider-node" "^3.973.2"
+    "@aws-sdk/middleware-sdk-s3" "^3.972.98"
     "@aws-sdk/signature-v4-multi-region" "^3.996.53"
     "@aws-sdk/types" "^3.975.2"
-    "@smithy/core" "^3.42.0"
+    "@smithy/core" "^3.43.2"
     "@smithy/fetch-http-handler" "^5.8.1"
     "@smithy/node-http-handler" "^4.14.2"
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/core@^3.977.4", "@aws-sdk/core@^3.982.0", "@aws-sdk/core@^3.982.2":
+"@aws-sdk/core@^3.977.4", "@aws-sdk/core@^3.982.2":
   version "3.982.2"
   resolved "https://registry.yarnpkg.com/@aws-sdk/core/-/core-3.982.2.tgz#d4c95ce86bd6011278ffa4ff3c63f23e4bd2b12c"
   integrity sha512-HfR8wRRXRAXC1/baKX3oLhTd9oky9ZRaDLSRFx8wufNH0eiOgLBbiaaJ6cInbNePQ5Udl4dlP8KqX7f4wScFQg==
@@ -121,7 +121,7 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/credential-provider-node@^3.972.76", "@aws-sdk/credential-provider-node@^3.973.0":
+"@aws-sdk/credential-provider-node@^3.972.76", "@aws-sdk/credential-provider-node@^3.973.2":
   version "3.973.2"
   resolved "https://registry.yarnpkg.com/@aws-sdk/credential-provider-node/-/credential-provider-node-3.973.2.tgz#ab5c8d6f014cab2281e81fe222e0f8ebfa0a434d"
   integrity sha512-iChm8x0NFwCXSfYzCuA1IS33fnW4N3EZCuwItMy1pOCMwVH5OLCIxjO82btS45oQvMgnDObUsSf9s80Yox8XMQ==
@@ -175,10 +175,10 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/middleware-sdk-s3@^3.972.96":
-  version "3.972.98"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/middleware-sdk-s3/-/middleware-sdk-s3-3.972.98.tgz#d33652c4e6fedfdd85c1dfd3b93d9b4489e9f4f2"
-  integrity sha512-EQoNB4sJF5Wst/fPVLP3yct/p/DjpAi2VuqiNTT++XaXT+B1qRRnmx8xHvqaE7pWNnMe/mOnsVCxBhnBevJlZA==
+"@aws-sdk/middleware-sdk-s3@^3.972.98":
+  version "3.972.99"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/middleware-sdk-s3/-/middleware-sdk-s3-3.972.99.tgz#3a2c492fd5ff4ea6f31b9f1a4bbb8a0fe0878936"
+  integrity sha512-xUIjA9OzL89D75dYI+Qz/Ctuc1Afw/Kyuev7YY1u9MFe4rdM+rBMGecSVZnSmSgwWDcmypAj2rn5gKy45tcxqg==
   dependencies:
     "@aws-sdk/core" "^3.982.2"
     "@aws-sdk/signature-v4-multi-region" "^3.996.53"
