@@ -1774,13 +1774,13 @@
   dependencies:
     "@salesforce/ts-types" "^3.2.4"
 
-"@salesforce/plugin-command-reference@^3.1.173":
-  version "3.1.173"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-command-reference/-/plugin-command-reference-3.1.173.tgz#8fbd8f497b76cb9eb7bc787f1b0eb26b142f271c"
-  integrity sha512-aLAnBifTRORWSQnkI8N7y2ds4M6SHrFpdoGh69/t4/9bsf3LYOUUmWRCxw8ikld8H4ZwY+W/GQgU2XixBKUvhA==
+"@salesforce/plugin-command-reference@^3.1.174":
+  version "3.1.174"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-command-reference/-/plugin-command-reference-3.1.174.tgz#c45b2353c24d53fb66a45239ed2ebe95f7efe09a"
+  integrity sha512-hO/4eOzzhijd7Vy8QAmnJ+MWMC5Hg825pbJC/7epJjSFVZPN89Ym5yqFVhu2yERdZYhRcM3IUmibtekbipOaqg==
   dependencies:
     "@oclif/core" "^5.1.18"
-    "@salesforce/core" "^9.6.6"
+    "@salesforce/core" "^9.8.3"
     "@salesforce/kit" "^4.0.12"
     "@salesforce/sf-plugins-core" "^13.0.15"
     "@salesforce/ts-types" "^3.2.2"
