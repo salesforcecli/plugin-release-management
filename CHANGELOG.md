@@ -1,3 +1,9 @@
+## [6.1.61](https://github.com/salesforcecli/plugin-release-management/compare/6.1.60...6.1.61) (2027-01-02)
+
+### Bug Fixes
+
+- **deps:** bump @smithy/types from 4.21.0 to 4.22.0 ([a3d2112](https://github.com/salesforcecli/plugin-release-management/commit/a3d2112dd9c146e66dfe26ca8131c909224f1e33))
+
 ## [6.1.60](https://github.com/salesforcecli/plugin-release-management/compare/6.1.59...6.1.60) (2027-01-01)
 
 ### Bug Fixes
