@@ -1,3 +1,9 @@
+## [6.1.63](https://github.com/salesforcecli/plugin-release-management/compare/6.1.62...6.1.63) (2027-01-02)
+
+### Bug Fixes
+
+- **deps:** bump ws from 8.23.1 to 8.23.4 ([6fa438c](https://github.com/salesforcecli/plugin-release-management/commit/6fa438ccd9fe82e5d58d71a36500d365d48ffa58))
+
 ## [6.1.62](https://github.com/salesforcecli/plugin-release-management/compare/6.1.61...6.1.62) (2027-01-02)
 
 ### Bug Fixes
